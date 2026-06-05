@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Boss AutoPitch Assistant",
+  "version": "0.1.0",
+  "description": "Scan BOSS Zhipin job listings, score fit, and draft personalized greetings with human confirmation.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": ["https://www.zhipin.com/*", "https://*.zhipin.com/*"],
+  "action": {
+    "default_title": "Boss AutoPitch",
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": ["https://www.zhipin.com/*", "https://*.zhipin.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

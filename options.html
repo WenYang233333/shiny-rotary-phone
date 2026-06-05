@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <title>Boss AutoPitch 设置</title>
+    <link rel="stylesheet" href="options.css">
+  </head>
+  <body>
+    <main>
+      <h1>Boss AutoPitch 设置</h1>
+      <section>
+        <label>
+          姓名
+          <input id="name" placeholder="例如：张三">
+        </label>
+        <label>
+          学校 / 专业 / 届别
+          <input id="school" placeholder="例如：某大学 网络空间安全专业 2027届">
+        </label>
+        <label>
+          候选人定位
+          <input id="candidateProfile" placeholder="例如：985 本科">
+        </label>
+        <label>
+          信息安全方向亮点
+          <textarea id="securityHighlights" rows="5"></textarea>
+        </label>
+        <label>
+          AI 产品运营 / PM 方向亮点
+          <textarea id="aiHighlights" rows="5"></textarea>
+        </label>
+        <label>
+          期望城市
+          <input id="cities" placeholder="例如：上海、杭州、深圳、北京">
+        </label>
+        <label>
+          每日建议投递上限
+          <input id="dailyLimit" type="number" min="1" max="200">
+        </label>
+        <button id="save">保存</button>
+        <span id="status"></span>
+      </section>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>
